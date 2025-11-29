@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InspireOne Educational Services - Registration</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f2f6f9;
+      overflow-x: hidden;
+    }
+
+    /* Animated gradient background */
+    .animated-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(45deg, #0a8a47, #0e5e3a, #14b15a, #0a8a47);
+      background-size: 400% 400%;
+      animation: gradientMove 12s ease infinite;
+      z-index: -1;
+      opacity: 0.25;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      padding: 40px 20px 20px 20px;
+      color: #0a8a47;
+      font-size: 32px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      animation: fadeInDown 1s ease;
+    }
+
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Form Card */
+    .form-container {
+      max-width: 450px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+      animation: riseUp 1.3s ease;
+    }
+
+    @keyframes riseUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      text-align: center;
+      color: #0a8a47;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus, select:focus {
+      border-color: #0a8a47;
+      box-shadow: 0 0 6px rgba(10,138,71,0.3);
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #0a8a47;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0f6c3e;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    /* Success Message */
+    .success {
+      display: none;
+      margin-top: 15px;
+      padding: 12px;
+      background: #d4f8e4;
+      color: #087a3a;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    @media (max-width: 500px) {
+      header { font-size: 26px; }
+      .form-container { margin: 20px; padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="animated-bg"></div>
+
+<header>InspireOne Educational Services</header>
+
+<div class="form-container">
+  <h2>Register Now</h2>
+
+  <div class="success" id="successMsg">✔ Your details were submitted successfully!</div>
+
+  <form id="regForm">
+    <!-- <form action="/submit" method="POST"></form> -->
+    <select name="course" required>
+      <option value="" disabled selected>Interested Course *</option>
+      <option>MBA</option>
+      <option>PGDM</option>
+      <option>Other</option>
+    </select>
+
+    <input type="text" name="name" placeholder="Name *" required />
+    <input type="text" name="fatherName" placeholder="Father Name *" required />
+    <input type="date" name="dob" required />
+    <input type="text" name="address" placeholder="Address *" required />
+    <input type="number" name="cell" placeholder="Cell *" required />
+    <input type="text" name="qualification" placeholder="Qualification *" required />
+    <button type="submit">REGISTER</button>
+    
+  </form>
+</div>
+<script>
+  const form = document.getElementById('regForm');
+  const successMsg = document.getElementById('successMsg');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const formData = Object.fromEntries(new FormData(form));
+    const res = await fetch('/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(formData)
+    });
+    if (res.ok) {
+      successMsg.style.display = 'block';
+      form.reset();
+      setTimeout(() => successMsg.style.display = 'none', 4000);
+    }
+  });
+</script>
+</body>
+</html>

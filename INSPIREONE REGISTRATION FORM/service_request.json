@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "windy-tiger-479706-s4",
+  "private_key_id": "44b63e2380a767ef73c8bec9159f386446d577a9",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDiTHlO349gWWVN\n8jYJZ+T5HEzcGsAcsktdt3mAgbyEhfc6fbAA8Jrsy7n7iIleLJpHhwAvflWBNQVp\nnJ30GygjYgkCH160nj6hcAny4hjHDZQGDtm6CL7Z/L0SubwqE7uQ8oof5cdTAsFb\nLmKPg30iOxldTMVZBdmk/JLjlF/X0t5WbJ2c6MzttskBK4qOR1uoeqkyiEKYqIp/\n+cFYigXiYoi/+wyGfP1pjXFg3wlxeZ23u7saUxSYgSj7PJFbZtwJ7n45YLJyx+OF\nsIhnksZ2KCEfrhtlyXH7+BEZNnUlHR85xM4dUHxdmqD0JzDCHs/YPv0SXAyCo5Pi\niesuSKYlAgMBAAECggEAF50AOX01cknRutDv14pqR54u3PbDnhryp0xKVuDywWdT\nNVzBHU/98oCNnxQPtW51CMqq98m4dVuJfYw0pTCiPxLvOrP4R2ONyH2u5BO4nyip\nDfrFuFZKR+fJ+Oa9nixh8Y2FYS+yXVSXxYJxEWWYjJZbHrOwkgn8vG0IjMvCNnxd\nqEMf8J8+VwN0++y5d3kOUgrlLSmeB+LjA7bw0yDDS1gwp58zhWwRX1/f6knUU2iN\nH9fWHEUXKlRlDwEtR3mHzGFHgvFLl4RL2ZmkhpTgHTBizZzT70fT7TKRllRVoI0Z\nVDaPhPT7OXrAcjFRnxo1MO0JpjHIPhCbfEPYyGDAIQKBgQD5nCrtAJWX/Wz5KHH3\n8KHB7iLQjW8kM5QChXM4BEZz99iSwyZpiWUYY3dao0QonEEDyhpBI8Oga8vM2wog\nqhwH4DbJcfAiumU4+lervCXAlfQ5HB9BoIkfyDn2SSVfGC7ruiR23Ec6IpYsPObw\n8RVy1CDsY0p5UXf8CigHxbSjEQKBgQDoF4jKUb9W64qrFvi/n8ejAhRXspBS119n\ntKxc90pi1mY/cT2P2syoYYy6g12S8LP8dh7iwjy+TJUJ8NUyi2pDl4fUqlwe3EVq\nZzQrvi8/aUCw0N2v7saTCe2BcebS0kLdes0kV3WzkRmvNdPwEGIXoAavI1NxxKuU\n9681cGtp1QKBgQCR7BsoLKRHk48mZd+irBlUj0vpEhX8Wu7XPn7qK42odCc3PUDy\nh7EDPfrjkPjiqN5VQcxxcmAGI56kJxVXnTr/27MLt0FEfCV61tdz/W0wljmNPYSE\nUD55xwsjkQV4/2FGy65Pkl1NfjS+refwyW/Zjmuk5jL+k4MKZEGcsZb1kQKBgC67\nbmOuiiRqUQWaHoQXHA+Kf6YY4k6L5z3udzZQ5L16BiSIHKk2mTbeTYPQp6rKpLMU\n5asrCSgYK3pQ79y5jbAGducvVlUwbRm7phmYtdLC0q/HnpuqLHm26gfCc4PHqocG\nDwBeS+jYMp/A6ufPpLC1HCNvrYGe5B2esbzE4hvxAoGBAL7YdOEsOD/Whba3i5j5\ntOc0iJH6vyU/MFIerpA9/n50fCUbCQKKdBQiNFLlAihSNcWeaEzp4wxGuoMYCYeG\nLID6EhOt4Kp8TXE66g6dpYPt6yBuMPZIGd/7mRKqExXuVy1mRg+FaA3F8v2w+LzE\n4XdnDd1gArATppSdBAg4IiLK\n-----END PRIVATE KEY-----\n",
+  "client_email": "google-sheetsid@windy-tiger-479706-s4.iam.gserviceaccount.com",
+  "client_id": "117696925477005372224",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/google-sheetsid%40windy-tiger-479706-s4.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
